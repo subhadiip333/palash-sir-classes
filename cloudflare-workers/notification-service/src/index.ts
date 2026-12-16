@@ -130,9 +130,18 @@ export default {
       const supabase = createClient(env.SUPABASE_URL, env.SUPABASE_ANON_KEY, {
         global: { headers: { Authorization: `Bearer ${token}` } },
       });
+      const {
+        data: { user: caller },
+        error: authError,
+      } = await supabase.auth.getUser(token);
+      if (authError || !caller) {
+        return jsonResponse({ error: 'Unauthorized' }, 401);
+      }
+
       const { data: userProfile, error: profileError } = await supabase
         .from('profiles')
         .select('role')
+        .eq('id', caller.id)
         .single();
       if (profileError || !userProfile || !['admin', 'teacher'].includes(userProfile.role)) {
         return jsonResponse({ error: 'Forbidden: Only instructors and admins can broadcast alerts.' }, 403);
