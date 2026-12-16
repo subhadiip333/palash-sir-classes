@@ -1,0 +1,7 @@
+# Example key.properties for signing production Android App Bundle (.aab)
+# Copy this file to student-app/android/key.properties and replace with your actual keystore details.
+# Keep key.properties and palash-release.jks out of Git; back up the keystore securely.
+storePassword=your-keystore-password
+keyPassword=your-key-password
+keyAlias=palashclasses
+storeFile=palash-release.jks

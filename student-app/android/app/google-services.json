@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193440015023",
+    "project_id": "palash-sir-classes",
+    "storage_bucket": "palash-sir-classes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193440015023:android:6e069cb38a15425e55ea5a",
+        "android_client_info": {
+          "package_name": "com.palashclasses.student"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6lzyIaFMyzFiXHnAkPfU3k8DjLh042KY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

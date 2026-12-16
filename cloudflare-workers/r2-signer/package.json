@@ -1,0 +1,18 @@
+{
+  "name": "r2-signer",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker for R2 secure presigned downloads and uploads with Supabase RLS authentication",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.48.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250109.0",
+    "typescript": "^5.7.2",
+    "wrangler": "^3.107.0"
+  }
+}

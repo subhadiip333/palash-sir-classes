@@ -1,0 +1,40 @@
+name: palash_classes_student
+description: "Palash Sir Classes - Student Mobile Application"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.8.0
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.2
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  url_launcher: ^6.3.1
+  webview_flutter: ^4.10.0
+  webview_flutter_android: ^4.10.0
+  permission_handler: ^11.3.1
+  youtube_player_flutter: ^9.1.1
+  firebase_core: ^3.11.0
+  firebase_messaging: ^15.2.3
+  flutter_local_notifications: ^18.0.1
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# flutter_inappwebview_android 1.1.3 uses proguard-android.txt, which AGP 9 rejects.
+# Keep the compatibility patch in the repository instead of editing the global Pub cache.
+dependency_overrides:
+  flutter_inappwebview_android:
+    path: third_party/flutter_inappwebview_android
+
+flutter:
+  uses-material-design: true

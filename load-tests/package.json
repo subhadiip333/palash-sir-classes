@@ -1,0 +1,13 @@
+{
+  "name": "palash-classes-load-tests",
+  "version": "1.0.0",
+  "description": "Concurrency load test suite simulating 150 simultaneous students across test submissions and PDF downloads",
+  "main": "concurrent_test_submissions.js",
+  "scripts": {
+    "test:submissions": "node concurrent_test_submissions.js",
+    "test:downloads": "node concurrent_pdf_downloads.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.48.0"
+  }
+}
